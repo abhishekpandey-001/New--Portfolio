@@ -54,10 +54,7 @@ const Hero = () => {
         transition={{ duration: 0.45, delay: 0.1, ease: "easeOut" }}
         className="max-w-lg mt-4 text-sm text-white/60 md:text-sm"
       >
-        Frontend-focused Software Engineer skilled in building scalable and
-        performance-optimized React applications. Experienced in modular
-        architecture, RESTful API integration, and deploying projects with
-        measurable performance improvements.
+        Frontend-focused Software Engineer with strong expertise in building scalable and performance-optimized React applications. Experienced in designing modular architectures, integrating REST APIs, and delivering smooth user experiences. Recently started my professional journey, with growing focus on backend development using Node.js and MongoDB.
       </motion.p>
     </section>
   );

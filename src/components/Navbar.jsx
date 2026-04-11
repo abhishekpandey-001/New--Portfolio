@@ -10,6 +10,7 @@ import { useState, useEffect } from "react";
 const Navbar = () => {
   const navItems = [
     { title: "About", href: "#about" },
+    { title: "Expperience", href: "#experience" },
     { title: "Skills", href: "#skills" },
     { title: "Projects", href: "#projects" },
     { title: "Contact", href: "#contact" },

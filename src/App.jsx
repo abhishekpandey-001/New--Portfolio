@@ -1,6 +1,7 @@
 import ContactSection from "./components/ContactSection"
 import Contributions from "./components/Contributions"
 import Education from "./components/Education"
+import Experience from "./components/Experience"
 import Footer from "./components/Footer"
 import Hero from "./components/Hero"
 import Navbar from "./components/Navbar"
@@ -13,9 +14,10 @@ const App = () => {
     <div className="">
       <Navbar/>
       <Hero/>
-      <Education/>
-      <Skills/>
+      <Experience/>
       <Projects/>
+      <Skills/>
+      <Education/>
       <Contributions/>
       <ContactSection/>
       <Footer/>
