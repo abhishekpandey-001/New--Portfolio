@@ -34,9 +34,9 @@ const Footer = () => {
         
         {/* Left */}
         <p className="flex items-center gap-2 text-sm text-white/60">
-          Made with
-          <IconHeart size={16} className="text-red-500" />
-          by <span className="text-white/80">Abhishek Pandey</span>
+         Built with React & ☕ by{" "}
+          <span className="text-white/80">Abhishek Pandey</span>{" "}
+          • © {new Date().getFullYear()}
         </p>
 
         {/* Right */}
