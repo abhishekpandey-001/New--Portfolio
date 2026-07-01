@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 
+
 const Experience = () => {
   return (
     <motion.div
@@ -20,7 +21,7 @@ const Experience = () => {
         {/* Company Logo */}
         <div className="h-12 w-12 flex-shrink-0 overflow-hidden rounded-md">
           <img
-            src="/company.png" // replace with company logo
+            src="/company.jfif" // replace with company logo
             alt="366 Pi Technologies Logo"
             className="h-full w-full object-contain"
           />
@@ -29,10 +30,10 @@ const Experience = () => {
         {/* Text */}
         <div className="flex flex-col">
           <h3 className="text-base font-semibold text-[#e5e5e5]">
-            366 Pi Technologies
+            HOOC AI Technologies
           </h3>
           <p className="text-sm text-white/70">
-            Software Engineer (Frontend)
+            Full Stack Developer Intern
           </p>
         </div>
 
@@ -44,18 +45,21 @@ const Experience = () => {
 
       {/* Description */}
       <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-white/70">
-        <li>
-          Building and optimizing scalable frontend applications using React and modern JavaScript
-        </li>
-        <li>
-          Working with REST APIs and focusing on clean, maintainable architecture
-        </li>
-        <li>
-          Collaborating with team members to develop production-ready features
-        </li>
-        <li>
-          Improving performance, responsiveness, and overall user experience
-        </li>
+       <li>
+  Replaced Firebase OTP with a third-party SMS API, cutting per-OTP cost to Rs. 0.40 and eliminating cloud vendor dependency for a pre-launch SaaS product.
+</li>
+<li>
+  Integrated REST APIs across React frontend and Node.js/Express/MongoDB backend, enabling seamless data flow and consistent end-to-end application behavior.
+</li>
+<li>
+  Architected a centralized i18n system using shared JSON files, shipping multi-language support for 3 languages — English, Hindi, and Punjabi — across the application.
+</li>
+<li>
+  Collaborated with DevOps team on CI/CD pipeline setup and automated deployment workflows, contributing directly to production release readiness.
+</li>
+<li>
+  Resolved multiple UI bugs across React components, improving frontend stability and maintaining visual consistency throughout active pre-launch development.
+</li>
       </ul>
     </motion.div>
   );
