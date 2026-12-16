@@ -35,7 +35,8 @@ const Contributions = () => {
                     blockSize={11}
                     blockMargin={2}
                     fontSize={14}
-                    blockRadius={1}
+                    blockRadius={3}
+                    year={2026}
                     errorMessage="Can't acces github currently"
                     theme={{ light: ['hsl(0, 0%, 92%)', 'firebrick'], dark: ['#333', 'rgb(214, 16, 174)'] }}
                     style={{
